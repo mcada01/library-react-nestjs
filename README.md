@@ -2,6 +2,12 @@
 
 Full stack app to manage books and authors. Built as a technical assessment.
 
+## Screenshots
+
+![Book list](docs/screenshots/library-libros.png)
+
+![New book form](docs/screenshots/library-nuevo-libro.png)
+
 ## Tech stack
 - **Web:** React 17, Redux, Redux-Saga, React Router 5, React Hook Form, Bootstrap 4
 - **API:** Node.js, NestJS 7, TypeORM
