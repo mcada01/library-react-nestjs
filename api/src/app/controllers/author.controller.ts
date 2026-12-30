@@ -106,9 +106,9 @@ export class AuthorController {
   public async create(@Response() res, @Body() authorDto: AuthorDto) {
     authorDto.nationality = authorDto.nationality.toUpperCase();
     authorDto.firstName = authorDto.firstName.toUpperCase();
-    authorDto.secondName = authorDto.secondName.toUpperCase();
+    authorDto.secondName = authorDto.secondName?.toUpperCase();
     authorDto.lastName = authorDto.lastName.toUpperCase();
-    authorDto.secondLastName = authorDto.secondLastName.toUpperCase();
+    authorDto.secondLastName = authorDto.secondLastName?.toUpperCase();
     const authorExists = await this._service.findOne({
       where: {
         nationality: authorDto.nationality,
@@ -159,9 +159,9 @@ export class AuthorController {
   public async update(@Param() param, @Response() res, @Body() body) {
     body.nationality = body.nationality.toUpperCase();
     body.firstName = body.firstName.toUpperCase();
-    body.secondName = body.secondName.toUpperCase();
+    body.secondName = body.secondName?.toUpperCase();
     body.lastName = body.lastName.toUpperCase();
-    body.secondLastName = body.secondLastName.toUpperCase();
+    body.secondLastName = body.secondLastName?.toUpperCase();
     const authorExists = await this._service.findOne({
       where: {
         nationality: body.nationality,
